@@ -1,0 +1,59 @@
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+header {
+    background: linear-gradient(to right, #021b79, #0575e6);
+}
+
+#heroSection {
+    background: linear-gradient(to right, #021b79, #0575e6);
+    width: 100%;
+}
+
+#firstcard {
+    transform: scale(0.9);
+}
+
+#card:hover,
+#bmw:hover {
+    transform: scale(1.1);
+    transition: all 0.5s ease-in-out;
+}
+
+#firstcard:hover {
+    transform: scale(1);
+    transition: all 0.4s linear;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    transition: all 0.4s linear;
+}
+
+.card-group {
+    transform: scale(0.9);
+}
+
+.card-group:hover {
+    transform: scale(1);
+    transition: all 0.4s linear;
+}
+
+#carda:hover {
+    transform: translateY(-10px);
+    transition: all 0.3s linear;
+}
+
+#span {
+    border-bottom: 2px solid rgb(5, 41, 88);
+}
+
+#Cardi:hover {
+    transform: scale(1.1);
+    transition: all 0.3s linear;
+}
